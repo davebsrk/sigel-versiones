@@ -1,10 +1,9 @@
 {
-  "version": "0.11.1",
-  "notas": "Versión 0.11.1\n\n- Grupos de creación: en Secciones se crean los grupos del año y se les agregan estudiantes por nombre o cédula; el nombre aparece en la certificación de calificaciones.\n- Foto del estudiante: solo se aceptan imágenes PNG o JPG válidas, de hasta 25 MB; los archivos dañados, incompletos o de otro tipo se rechazan con un aviso.\n- Seguridad: las imágenes (fotos, logo y contratapa) se revisan antes de abrirlas y antes de usarlas desde un respaldo.",
-  "url": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.11.1/SIGEL.exe",
-  "tamano": 99264512,
-  "zip": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.11.1/SIGEL.zip",
-  "tamano_zip": 37740606,
-  "sha256": "ee493dc6c21e769de6226929ac05db541a834ad2b765bf60a32246c318b0f9b3",
-  "firma": "jWgG8JLpAafmld7gNgLGWmE9B809bNH1aEZ5LoYkVoUD5lLvkbX7IbUhjUQFJK3zH/Rwmuf1Dgp8Y7SMIcahDA=="
+  "version": "0.12.0",
+  "notas": "Versión 0.12.0\n\n- Aspecto nuevo: todas las pantallas tienen un diseño más claro y ordenado, y se adaptan mejor a las ventanas pequeñas.\n- Barra superior: el buscador de estudiantes, el año escolar y su usuario están siempre a la vista.\n- Inicio: reúne lo que está por atender, la matrícula por año, los estudiantes en riesgo de repetir y los cumpleaños de la semana.\n- Paso de año: se revisa sección por sección, con la causa de cada resultado a la vista.\n- Certificación de calificaciones: Distrito Capital aparece como «DT».\n- Avisos: explican con palabras sencillas qué ocurrió y qué hacer.\n- Registro de errores: el detalle técnico queda en el archivo «registro.txt», sin datos de estudiantes ni claves.\n- Dos computadoras: si el liceo usa una PC conectada, actualice primero esa y después la principal.",
+  "url": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.0/SIGEL.exe",
+  "tamano": 106835968,
+  "zip": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.0/SIGEL.zip",
+  "tamano_zip": 39832451,
+  "sha256": "aa1a2f07bc5d0f9c5875a6749c6fe6748e7cd4d91d388e4e983160b1793ac52c"
 }
