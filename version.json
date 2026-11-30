@@ -1,10 +1,9 @@
 {
-  "version": "0.12.0",
-  "notas": "Versión 0.12.0\n\n- Aspecto nuevo: todas las pantallas tienen un diseño más claro y ordenado, y se adaptan mejor a las ventanas pequeñas.\n- Barra superior: el buscador de estudiantes, el año escolar y su usuario están siempre a la vista.\n- Inicio: reúne lo que está por atender, la matrícula por año, los estudiantes en riesgo de repetir y los cumpleaños de la semana.\n- Paso de año: se revisa sección por sección, con la causa de cada resultado a la vista.\n- Certificación de calificaciones: Distrito Capital aparece como «DT».\n- Avisos: explican con palabras sencillas qué ocurrió y qué hacer.\n- Registro de errores: el detalle técnico queda en el archivo «registro.txt», sin datos de estudiantes ni claves.\n- Dos computadoras: si el liceo usa una PC conectada, actualice primero esa y después la principal.",
-  "url": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.0/SIGEL.exe",
-  "tamano": 106835968,
-  "zip": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.0/SIGEL.zip",
-  "tamano_zip": 39832451,
-  "sha256": "aa1a2f07bc5d0f9c5875a6749c6fe6748e7cd4d91d388e4e983160b1793ac52c",
-  "firma": "EahudOiiKdWm1PnOt3DCTNonJ721+FkQ9MOJA/X4Guv1OIc6OxzXg2pP+4eEslnxssNrgvc948+Y9O52Z2aEBw=="
+  "version": "0.12.1",
+  "notas": "Versión 0.12.1\n\n- Boletín: la cédula aparece como «C.I. V-» o «C.I. E-» y el número; la cédula escolar, como «C.E.» y el número.\n- Constancias y certificación: la cédula escolar ya no lleva V ni E; la certificación indica si es cédula de identidad o escolar, y la constancia de retiro muestra V o E en la cédula de identidad.\n- Datos dañados: si el archivo de datos está dañado, SIGEL ofrece restaurar el último respaldo guardado en la computadora y conserva el archivo dañado.\n- Lectura más clara: los textos secundarios y los bordes de los campos se distinguen mejor.\n- Paso de año: si faltan notas, la confirmación indica cuántos estudiantes no las tienen todas.\n- Formatos: «Selección manual» empieza sin ningún formato marcado.\n- Teclado: en las listas se puede elegir con las flechas y Enter, y la tecla Esc cierra «Agregar materia pendiente» y «Constancia de estudios».\n- Historial: avisa si una fecha está mal escrita y muestra los nombres con coma también de quienes ya no están.\n- Pantallas: correcciones en las secciones, el asistente y los boletines, y mejor aprovechamiento de las pantallas anchas.\n- Mensajes: indican la carpeta por su nombre y explican si la actualización descargada no coincide con la publicada.\n- Accesibilidad: los campos y los estudiantes de la lista tienen nombre para los lectores de pantalla.",
+  "url": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.1/SIGEL.exe",
+  "tamano": 107224064,
+  "zip": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.1/SIGEL.zip",
+  "tamano_zip": 39953770,
+  "sha256": "ef552864e1f82053e08d3d6ba22befc73a90445e472041c22300a36e95b04792"
 }
