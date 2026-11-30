@@ -5,5 +5,6 @@
   "tamano": 107232256,
   "zip": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.2/SIGEL.zip",
   "tamano_zip": 39954401,
-  "sha256": "7813111ee51933224624adc8bd4142897a86e04011a511a31133522b033956ae"
+  "sha256": "7813111ee51933224624adc8bd4142897a86e04011a511a31133522b033956ae",
+  "firma": "fa9pu/tpI8nj6+mfUJQK/pw2pfOCsPRiIO3gqgdGNHs00dyGnk4B8PP5ZY6TWRJUpWxTZOXkHOgleBK2vCViCg=="
 }
