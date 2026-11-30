@@ -1,10 +1,9 @@
 {
-  "version": "0.12.3",
-  "notas": "Versión 0.12.3\n\n- Aviso de versión nueva: en la pantalla de acceso indica que debe entrar con su usuario para actualizar, y «Ver novedades» se distingue mejor.\n- Novedades: la ventana de la pantalla de acceso es más clara.",
-  "url": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.3/SIGEL.exe",
-  "tamano": 107296768,
-  "zip": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.3/SIGEL.zip",
-  "tamano_zip": 39968920,
-  "sha256": "216f88d45643805ffd407565ef24f169538655bc7d116f513d5f36fb9cc0232c",
-  "firma": "s/655twAc0+JQpySEwEWr3Qv+i4hwjuAvIZO9lLGDzPCG3YDlo2ZXfrA+hGcGhmd2nA/pK6ZmvJMWuX8CFFdDQ=="
+  "version": "0.12.4",
+  "notas": "Versión 0.12.4\n\n- Respaldos en esta computadora: se explica qué es la carpeta extra y para qué sirve.\n- Llevar los datos a otra computadora: indica qué contiene el archivo, los pasos para hacerlo y qué sucede al abrirlo.",
+  "url": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.4/SIGEL.exe",
+  "tamano": 107352064,
+  "zip": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.4/SIGEL.zip",
+  "tamano_zip": 39986802,
+  "sha256": "54b2ce593620fdb4c7d9c1a14e89f1126673765e62e4060e293cd9fb3e8fcf5f"
 }
