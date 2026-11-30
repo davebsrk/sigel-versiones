@@ -1,10 +1,9 @@
 {
-  "version": "0.12.1",
-  "notas": "Versión 0.12.1\n\n- Boletín: la cédula aparece como «C.I. V-» o «C.I. E-» y el número; la cédula escolar, como «C.E.» y el número.\n- Constancias y certificación: la cédula escolar ya no lleva V ni E; la certificación indica si es cédula de identidad o escolar, y la constancia de retiro muestra V o E en la cédula de identidad.\n- Datos dañados: si el archivo de datos está dañado, SIGEL ofrece restaurar el último respaldo guardado en la computadora y conserva el archivo dañado.\n- Lectura más clara: los textos secundarios y los bordes de los campos se distinguen mejor.\n- Paso de año: si faltan notas, la confirmación indica cuántos estudiantes no las tienen todas.\n- Formatos: «Selección manual» empieza sin ningún formato marcado.\n- Teclado: en las listas se puede elegir con las flechas y Enter, y la tecla Esc cierra «Agregar materia pendiente» y «Constancia de estudios».\n- Historial: avisa si una fecha está mal escrita y muestra los nombres con coma también de quienes ya no están.\n- Pantallas: correcciones en las secciones, el asistente y los boletines, y mejor aprovechamiento de las pantallas anchas.\n- Mensajes: indican la carpeta por su nombre y explican si la actualización descargada no coincide con la publicada.\n- Accesibilidad: los campos y los estudiantes de la lista tienen nombre para los lectores de pantalla.",
-  "url": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.1/SIGEL.exe",
-  "tamano": 107224064,
-  "zip": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.1/SIGEL.zip",
-  "tamano_zip": 39953770,
-  "sha256": "ef552864e1f82053e08d3d6ba22befc73a90445e472041c22300a36e95b04792",
-  "firma": "dyNn7YH2o2G/KfgdBAAwUUl3TH7KK7Ncdl9YAzU+ZXAYrzic4KBNYtPglYgZvwlAnxY8t169XNNhS3+41x8RDA=="
+  "version": "0.12.2",
+  "notas": "Versión 0.12.2\n\n- Historial: los cambios de un estudiante, una inscripción, una materia pendiente, una sección o un usuario que se eliminó ya no se mezclan con los del que se crea después, y no se pierden.",
+  "url": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.2/SIGEL.exe",
+  "tamano": 107232256,
+  "zip": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.2/SIGEL.zip",
+  "tamano_zip": 39954401,
+  "sha256": "7813111ee51933224624adc8bd4142897a86e04011a511a31133522b033956ae"
 }
