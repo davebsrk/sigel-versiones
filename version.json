@@ -1,10 +1,9 @@
 {
-  "version": "0.12.2",
-  "notas": "Versión 0.12.2\n\n- Historial: los cambios de un estudiante, una inscripción, una materia pendiente, una sección o un usuario que se eliminó ya no se mezclan con los del que se crea después, y no se pierden.",
-  "url": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.2/SIGEL.exe",
-  "tamano": 107232256,
-  "zip": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.2/SIGEL.zip",
-  "tamano_zip": 39954401,
-  "sha256": "7813111ee51933224624adc8bd4142897a86e04011a511a31133522b033956ae",
-  "firma": "fa9pu/tpI8nj6+mfUJQK/pw2pfOCsPRiIO3gqgdGNHs00dyGnk4B8PP5ZY6TWRJUpWxTZOXkHOgleBK2vCViCg=="
+  "version": "0.12.3",
+  "notas": "Versión 0.12.3\n\n- Aviso de versión nueva: en la pantalla de acceso indica que debe entrar con su usuario para actualizar, y «Ver novedades» se distingue mejor.\n- Novedades: la ventana de la pantalla de acceso es más clara.",
+  "url": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.3/SIGEL.exe",
+  "tamano": 107296768,
+  "zip": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.3/SIGEL.zip",
+  "tamano_zip": 39968920,
+  "sha256": "216f88d45643805ffd407565ef24f169538655bc7d116f513d5f36fb9cc0232c"
 }
