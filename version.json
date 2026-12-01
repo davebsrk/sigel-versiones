@@ -1,10 +1,9 @@
 {
-  "version": "0.12.5",
-  "notas": "Versión 0.12.5\n\n- Guardado: cada cambio espera a quedar escrito en el disco. Así, un corte de luz no deshace lo último que se registró.",
-  "url": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.5/SIGEL.exe",
-  "tamano": 107352064,
-  "zip": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.5/SIGEL.zip",
-  "tamano_zip": 39985979,
-  "sha256": "8c4aa0519169fe6fd6629bbe756904f3a9302ab451b89bedbf591b6cfe2fb83e",
-  "firma": "1kvvvdXW8a+ncmEWAHdURBgc61HHqOqvM/NjX2LoQ/ZC30UdXspslOxL4+c2HMVc7QIKYk155XhNjGH7nlgyAg=="
+  "version": "0.12.6",
+  "notas": "Versión 0.12.6\n\n- Planillas de evaluación: Excel las abre sin avisos de reparación y tienen un diseño más claro, con los datos del curso en su recuadro y los textos largos completos.\n- Notas del estudiante: al buscar o abrir a otro estudiante, la pestaña Notas muestra siempre las suyas.\n- Ayudas: la información del ícono «i» se mantiene a la vista mientras el cursor está sobre él.\n- Ficha del estudiante: el botón de cerrar permanece en el mismo lugar.",
+  "url": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.6/SIGEL.exe",
+  "tamano": 107395584,
+  "zip": "https://github.com/davebsrk/sigel-versiones/releases/download/v0.12.6/SIGEL.zip",
+  "tamano_zip": 39989053,
+  "sha256": "e4d36c2b684cb53c992b70eb86d372fac995ac06310a0e2ad386e73681e52f50"
 }
